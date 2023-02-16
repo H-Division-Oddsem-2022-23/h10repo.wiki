@@ -58,15 +58,15 @@
                  =8.28g
                  =0.00828kg
 ##  Dimension of hand
-                  Length=10
-                  width=4
-   volume of hand =l*b*t
-                 =10*4*0.2
-                 =8cm^3
-   mass of hand =density*v
-                =0.69*8
-                =5.52g
-                =0.00552kg
+                  Length =10
+                  width =4
+            volume of hand =l*b*t
+                           =10*4*0.2
+                           =8cm^3
+            mass of hand =density*v
+                         =0.69*8
+                         =5.52g
+                         =0.00552kg
 ##  Dimension of wheel
     volume of wheel =4/3*pi*r^3
                    =4/3*pi*3^3
@@ -77,3 +77,25 @@
                   =0.01176kg
 ##  Total 
        mass of toy = 2*mass of side plate +front plate +back plate +top plate +base plate +4*face side plate +face front plate +back plate +2*mass of hand +4*mass of wheel
+                   =2*0.07748 +0.08624 +0.08624 +0.02980 +0.89805 +4*0.02988 +2*0.0992 +4*0.04176
+                   =1.74025kg
+##  Force
+       F=mg
+        =1.74*9.8*0.4
+        =6.8208kgm/s^2
+##  Force in newton =6.82*9.806
+                    =66.88N
+##  Torque:
+         T=force*radius
+          =66.88*3*10^-2
+          T=2.00
+##   considering safety factor =2*1.5 =3.5kgcm
+##   corresponding each motor rpm =100rpm
+##  power calculation
+               Arduino voltage =5v
+               current =dc motor*4
+                       =200ma*4
+               current =800ma
+               power =voltage*current
+                     =5*800*10^-3
+               power =4wt                       
